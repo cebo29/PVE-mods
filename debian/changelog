@@ -1,3 +1,58 @@
+pve-mods (..1) stable; urgency=low
+
+  * 5fe2b76 fix(node_info): correct false SATA SSD endurance alerts using ATA Device Statistics  (#525)
+  * a71bf9b fix(node_info): sort sensor chip keys in System Fans renderer (#522)
+  * b2ed65a fix(node_info): hide empty diagnostics heading (#519)
+  * c781eab fix(node_info): order summary charts alphabetically (#520)
+  * 774d4c2 fix(node_info): preserve secondary metrics layout (#518)
+  * 83bca74 fix(node_info): keep temperature threshold integer (#517)
+  * 8b5b056 fix(node_info): handle UTF-8 sensor output during config (#514)
+  * 1908691 docs(node_info): document IT8613E fan sensor support (#511)
+  * 27bc893 fix(node_info): move CPU sensor count next to name (#508)
+  * a4b3578 feat(network_topology): add network topology view (#507)
+  * 7dcbbb3 feat(ups): allow trusted users to manage UPS
+  * 9ccf5ff refactor(oidc_console_access): rename module to oidc_access_policy and centralize access policy
+  * 4583dc1 feat(ups): add UPS monitoring and configuration (#500)
+  * e8cffe3 fix(node_info): resolve exact AMD GPU model names (#503)
+  * a050e2f fix(node_info): Prevent GPU history rrdcached permission errors from flooding logs (#493)
+  * 06c123f test(node_info): consolidate GPU test runners (#494)
+  * a536f4f docs(node_info): explain duplicate sysfs temperatures (#492)
+  * cdc7870 feat(node_info): add configurable sysfs temperatures (#475)
+  * 9955626 feat(node_info): show UPS details in a live sorted grid (#490)
+  * de67e48 fix(configure): avoid false revert failure when enabling a module (#487)
+  * 111921c fix(node_info, nag_screen, node_search): support pve-manager 9.3.1 and proxmox-widget-toolkit 5.2.23 (#481)
+  * fcc1ae2 fix(debian): Change GUI upgrade interruptions with graceful service reloads (#474)
+  * 41464ad fix(nag_screen): support for proxmox-widget-toolkit 5.2.15 (#473)
+  * caa30d4 fix(oidc_console_access): OIDC console patch for pve-manager 9.2.31 (#471)
+  * 19f08d0 fix(node_info): restore compatibility with pve-manager 9.2.28 (#463)
+  * a48003b fix(debian): do not abort upgrade on patches in an unknown state (#458)
+  * e737be2 fix(node_info): hide generic tempN labels in other temperatures (#459)
+  * 0ebfb23 fix(uninstall): remove configuration preservation prompts (#445)
+  * cd7d072 feat(node_search): add guest network information to resource lists and search (#441)
+  * a45f514 refactor(guest_summary): rename guest_info module to guest_summary (#440)
+  * 0c18cc6 fix(node_info): fill percent series in history chart (#439)
+  * b89abb2 docs: update simulated screenshots (#437)
+  * eec42f1 fix(node_info): use independent column stacks on the node summary page (#434)
+  * 9fa987d fix(node_info): maintain Intel GPU CAP_PERFMON across apply, revert and intel_gpu_top upgrades (#433)
+  * 7ac7e14 test(node_info): add lm-sensors tests and promote SODIMM temperatures to DIMM entries (#432)
+  * 02da2cf refactor(node_info): rename GPU collector modules to GpuIntel, GpuNvidia and GpuAmd (#431)
+  * 03d3faf test(node_info): add Intel and NVIDIA GPU tests, fix NVIDIA N/A readings and GPU temperature threshold (#430)
+  * 407aabf fix(node_info): make _ask_yes_no default argument optional (#429)
+  * 2aba874 fix(debian): reset conffiles to defaults instead of deleting on remove (#428)
+  * 8b95e70 feat(node_info): show system fans as a table and document fan speeds (#425)
+  * 4ac6046 feat(guest_info): merge VM/LXC pressure into CPU and memory graphs (#424)
+  * 1acaf1a fix(node_info): show per-core/CCD CPU temperatures in the summary again (#423)
+  * 280bc49 feat(node_info): add native AMD GPU monitoring (#422)
+  * 2b88818 docs(readme): restructure for pve-mods deb, add screenshot, TOC (#421)
+  * 8f99b47 feat(node_info): make collector intervals configurable (#404)
+  * 9617f42 docs(node_info): Add screenshots (#420)
+  * 75ce16f refactor(node_info): move details info icons to row headings and add per-device tabs to CPU/UPS details windows (#419)
+  * 73d9de3 feat(node_info): simplify the GPU summary row and add a live GPU details window (#418)
+  * 384c140 feat(node_info): merge pressure-stall graphs into CPU/Memory charts and redesign GPU chart axes (#416)
+  * 1a37b76 fix(node_info): show the UPS serial number in the summary row (#417)
+
+ -- github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>  Tue, 22 Dec 2026 19:41:17 +0000
+
 pve-mods (2.3.3) stable; urgency=low
 
   * 5fe2b76 fix(node_info): correct false SATA SSD endurance alerts using ATA Device Statistics  (#525) by @ocsabaw
